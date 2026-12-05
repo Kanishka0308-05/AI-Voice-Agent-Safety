@@ -1,0 +1,9 @@
+# Pinned dependencies for VoiceGuard AI (local Python 3.10+ / Windows primary setup)
+streamlit==1.63.0
+pandas==3.0.5
+altair==6.3.0
+pytest==9.1.1
+
+# Optional supplementary LLM client (application runs 100% without any API key)
+google-genai==2.23.0
+
